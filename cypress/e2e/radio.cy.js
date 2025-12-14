@@ -5,6 +5,6 @@ describe('Basic element testing', () => {
         cy.get('[value="radio2"]').check().should('be.checked');
         
        
-
+        
     })
 })

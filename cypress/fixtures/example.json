@@ -1,6 +1,7 @@
 {
 
-  "Username": "standard_user",
+  "Url":"https://www.saucedemo.com/v1/",
+  "username": "standard_user",
   "password": "secret_sauce",
   "expected":"Congratulations student. You successfully logged in!"
 
